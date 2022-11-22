@@ -6,7 +6,7 @@
 #### External libraries
 #### Visual Studio Code
 ## Pre-declared
-### Uniforms
 ### Macros 
+### Uniforms
 ## Export
 ## Keyboard shortcuts
