@@ -1,6 +1,6 @@
 ## Introduction
 ### Philosophy
-### Workflow
+### [Workflow](workflow.md)
 #### Global
 #### IO
 #### External libraries
